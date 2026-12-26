@@ -38,7 +38,7 @@ The menu bar have two functions: Restart and Revoke.
 
 ### Author
 
-@ Author: (Yuri) Yuang Tong 
+@ Author: Yuang Tong 
 
 @ Date: Nov. 6, 2022
 
